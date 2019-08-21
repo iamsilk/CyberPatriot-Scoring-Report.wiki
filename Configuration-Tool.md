@@ -1,7 +1,6 @@
-# Configuration Tool
 The Configuration Tool is used to configure the aspects of the system which are scored.
 
-Starting up the Configuration Tool will show you all the sections which can be configured. The current format tries to replicate what you may see within secpol.msc or gpedit.msc within Windows (atleast for Account/Local Policies).
+Starting up the Configuration Tool will show you all the sections which can be configured. The current format tries to replicate what you may see within secpol.msc or gpedit.msc within Windows (at least for Account/Local Policies).
 
 The sections which are currently a part of this Scoring Report include:
 - Account Policies
@@ -32,6 +31,6 @@ All configurations can be saved by clicking the menu item File -> Save or Save A
 
 Multiple output files can be specified within the Advanced tab. More details are provided within the **Scoring Report** section.
 
-To prepare the system for practicing, you can remove the Configuration Tool by clicking the menu item `File -> Remove Configuration Tool`. This will remove the Configuration Tool.exe and shortcut for all on the system. Nothing else is affected by this removal. 
+To prepare the system for practising, you can remove the Configuration Tool by clicking the menu item `File -> Remove Configuration Tool`. This will remove the Configuration Tool.exe and shortcut for all on the system. Nothing else is affected by this removal. 
 
-The Configuration file can still be copied to a system with the Configuration Tool or a copy of the Configuration Tool executable can be placed on the machine to read/modify the configuration again. Countermeasures for doing this so simply may be placed in the future to restrict such easy accessibility to answers on a system.
+The configuration file can still be copied to a system with the Configuration Tool or a copy of the Configuration Tool executable can be placed on the machine to read/modify the configuration again. Currently, the only countermeasure for this is changing the password and iv in ConfigurationManager.cs for both the Scoring Report and Configuration Tool, then recompiling. This will encrypt the config file with the specified password and initialization vector.
