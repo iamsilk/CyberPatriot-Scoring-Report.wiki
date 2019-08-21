@@ -11,7 +11,7 @@ If you have any suggestions, open a ticket tagged as suggestion and it will be a
 
 If anything is unclear and needs better explanation, feel free to ask. I hope the documentation here will be enough to explain. I have worked to comment nearly all the code to help explain aspects of this project to those just learning of this project.
 
-[Example Image of Scoring Report](../blob/master/Scoring%20Report%20Example%20Image.png%3Fraw%3Dtrue)
+![Example Image of Scoring Report](../blob/master/Scoring%20Report%20Example%20Image.png?raw=true)
 
 # Links:
 - [Configuration Tool](./Configuration-Tool)
