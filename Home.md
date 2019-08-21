@@ -14,8 +14,8 @@ If anything is unclear and needs better explanation, feel free to ask. I hope th
 ![Example Image of Scoring Report](/Scoring%20Report%20Example%20Image.png)
 
 # Links:
-- [Configuration Tool](/Configuration-Tool)
-- [Scoring Report]()
-  - [Formatting]()
-- [Translations]()
-- [Development]()
+- [Configuration Tool](../Configuration-Tool)
+- [Scoring Report](../Scoring-Report)
+  - [Formatting Output](../Formatting-Output)
+- [Translations](../Translations)
+- [Development](../Development)
