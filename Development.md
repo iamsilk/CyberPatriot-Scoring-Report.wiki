@@ -1,0 +1,1 @@
+To mess with the source code, for the C# aspects, you're only going to need a compiler. However, to change stuff with the installer, you're going to need [Microsoft Visual Studio Installer Projects Extensions](https://marketplace.visualstudio.com/items?itemName=VisualStudioClient.MicrosoftVisualStudio2017InstallerProjects).
