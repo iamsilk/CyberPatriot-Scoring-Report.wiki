@@ -194,6 +194,10 @@ The following are the parameters for each translation, in the correct order:
   - Name of windows feature
 - WindowsFeatureUninstalled - Windows feature is Uninstalled
   - Name of windows feature
+### Forensic Questions
+- SectionForensics - Header of the Forensic Questions section
+- AnswerCorrect - Forensic question properly answered
+  - Title of forensic question
 ### Other
 - SectionOther - Header of the Other section
 - RemoteDesktop - Remote desktop allowance setting
