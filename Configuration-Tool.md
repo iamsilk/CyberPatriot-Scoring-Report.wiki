@@ -21,6 +21,7 @@ The sections which are currently a part of this Scoring Report include:
   - Inbound/Outbound Rule Checking
 - Services
 - Windows Features
+- Custom Registry checking
 - Other
   - Remote Desktop Protocol
   - Host file entry checking
