@@ -198,6 +198,10 @@ The following are the parameters for each translation, in the correct order:
 - SectionForensics - Header of the Forensic Questions section
 - AnswerCorrect - Forensic question properly answered
   - Title of forensic question
+### Custom Registry
+- SectionCustomRegistry - Header of Custom Registry section
+- RegistryKeyCustomOutput - Main format of custom registry value checking
+  - Custom output as set in configuration for this registry value
 ### Other
 - SectionOther - Header of the Other section
 - RemoteDesktop - Remote desktop allowance setting
