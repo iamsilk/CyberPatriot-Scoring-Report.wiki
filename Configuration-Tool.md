@@ -28,6 +28,8 @@ The sections which are currently a part of this Scoring Report include:
 
 For specifying users, you may specify either a username or security ID. This is a feature because accounts such as the default administrator and guest may be renamed, but you may still need to address details regarding their accounts.
 
+When specifying a security id, if the security id has a domain portion, replace it with the **domain** keyword. When checking security ids, **domain** is considered a wildcard.
+
 All configurations can be saved by clicking the menu item File -> Save or Save As. Saving by default will save to the Configuration.dat file in the installation location.
 
 Multiple output files can be specified within the Advanced tab. More details are provided within the **Scoring Report** section.
