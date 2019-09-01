@@ -22,6 +22,7 @@ The sections which are currently a part of this Scoring Report include:
 - Services
 - Windows Features
 - Custom Registry checking
+- Custom Process output checking
 - Other
   - Remote Desktop Protocol
   - Host file entry checking
