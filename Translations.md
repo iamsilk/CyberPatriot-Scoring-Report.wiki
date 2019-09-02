@@ -202,6 +202,14 @@ The following are the parameters for each translation, in the correct order:
 - SectionCustomRegistry - Header of Custom Registry section
 - RegistryKeyCustomOutput - Main format of custom registry value checking
   - Custom output as set in configuration for this registry value
+### Custom Processes
+- SectionCustomProcessOutput - Header of Custom Processes section
+- ProcessCustomOutput - Main format of custom process output checking
+  - Custom output as set in configuration for this process
+### Custom Files
+- SectionCustomFiles - Header of Custom Files section
+- CustomFilesCustomOutput - Main format of custom file checking
+  - Custom output as set in configuration for this file
 ### Other
 - SectionOther - Header of the Other section
 - RemoteDesktop - Remote desktop allowance setting
